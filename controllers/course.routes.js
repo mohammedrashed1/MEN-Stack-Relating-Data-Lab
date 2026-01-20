@@ -23,7 +23,7 @@ router.get("/delete/:id",async(req,res)=>{
 })
 
 router.get("/update",(req,res)=>{
-    res.render("update-course.ejs")
+    
 })
 
 router.post("/",async(req,res)=>{

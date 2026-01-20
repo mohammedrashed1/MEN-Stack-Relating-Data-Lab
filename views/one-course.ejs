@@ -12,6 +12,9 @@
     <p>Course price: <%= foundCourse.price %></p>
     <p>Course description: <%= foundCourse.description %></p>
     <p>Course instructor: <%= foundCourse.instructor.name %></p>
+    <form action="/courses/delete/<%= foundCourse._id %>" method="post">
+        <button >Delete Course</button>
+    </form>
     <p>Course reviews:</p>
     <% foundCourse.reviews.forEach((review) => { %>
         

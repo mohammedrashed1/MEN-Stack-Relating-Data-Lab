@@ -28,6 +28,6 @@ const courseSchema = new mongoose.Schema({
 })
 
 const Course = mongoose.model('Course',courseSchema)
+const Review = mongoose.model('Review',reviewsSchema)
 
-
-module.exports = Course
+module.exports = {Course, Review}
